@@ -1,0 +1,59 @@
+# --- Transparency & KDE Wayland Blur ---
+background_opacity 0.0
+background_blur 32
+dynamic_background_opacity yes
+
+# --- Tight Edge Spacing (Matches Konsole) ---
+font_size 11.5
+window_padding_width 2
+confirm_os_window_close 0
+
+# --- 2000s Aero / Sci-Fi Glass Colors ---
+foreground            #e6f7ff
+background            #071526
+selection_foreground  #041324
+selection_background  #38bdf8
+
+# Glowing Aero Cyan Cursor
+cursor                #38bdf8
+cursor_text_color     #041324
+cursor_shape          beam
+cursor_beam_thickness 1.8
+
+# URLs & Active Tab / Border Highlights
+url_color             #5ce1e6
+active_border_color   #38bdf8
+inactive_border_color #1e3a5f
+
+# 16-Color Aero / Sci-Fi Palette (High Readability on Blurred Glass)
+color0  #0b1e38
+color8  #476b94
+
+# Red / Coral
+color1  #ff5c7c
+color9  #ff859d
+
+# Green / Mint Aero
+color2  #2ee6a6
+color10 #6ef7c8
+
+# Yellow / Amber HUD
+color3  #ffd166
+color11 #ffe299
+
+# Blue / Electric Sky
+color4  #38bdf8
+color12 #7dd3fc
+
+# Magenta / Cyber Violet
+color5  #c084fc
+color13 #d8b4fe
+
+# Cyan / Ice Glass
+color6  #22d3ee
+color14 #67e8f9
+
+# White / Crisp Frost
+color7  #e0f2fe
+color15 #ffffff
+font_family Hurmit Nerd Font Mono

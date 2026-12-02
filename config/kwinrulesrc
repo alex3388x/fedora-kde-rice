@@ -1,0 +1,17 @@
+[15efb807-2056-4764-81c5-bc4397558793]
+Description=Opacity
+opacityactive=85
+opacityactiverule=2
+opacityinactive=75
+opacityinactiverule=2
+types=1
+
+[8a841855-ab3a-49cb-a199-e452d1c7a1a6]
+Description=Kitty Size
+size=1103,726
+sizerule=3
+wmclass=kitty
+wmclassmatch=1
+
+[General]
+Order=8a841855-ab3a-49cb-a199-e452d1c7a1a6,15efb807-2056-4764-81c5-bc4397558793
